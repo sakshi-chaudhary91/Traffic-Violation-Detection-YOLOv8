@@ -1,4 +1,4 @@
-# Traffic Violation Detection using YOLOv8     
+# Traffic Violation Detection using YOLOv8      
 
 Real-time traffic violation, vehicle, pedestrian, traffic signal, and sign detection built with **Ultralytics YOLOv8n** and **PyTorch** on Kaggle (Tesla T4 GPU) across **23 classes**.
 
